@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aayan Singh | Cricket Prediction</title>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '4217515898490557');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=4217515898490557&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --black:#0b0b0b;
+      --dark:#121212;
+      --yellow:#f5b400;
+      --red:#e50914;
+      --white:#ffffff;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0;font-family:'Poppins',sans-serif;}
+
+    body{
+      min-height:100vh;
+      background:linear-gradient(135deg,var(--black),var(--dark));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:var(--white);
+      overflow:hidden;
+    }
+
+    /* background glow */
+    body::before{
+      content:"";
+      position:absolute;
+      width:500px;
+      height:500px;
+      background:radial-gradient(circle,var(--yellow),transparent 70%);
+      top:-150px;
+      left:-150px;
+      opacity:0.15;
+      animation:pulse 6s infinite alternate;
+    }
+
+    body::after{
+      content:"";
+      position:absolute;
+      width:500px;
+      height:500px;
+      background:radial-gradient(circle,var(--red),transparent 70%);
+      bottom:-150px;
+      right:-150px;
+      opacity:0.15;
+      animation:pulse 6s infinite alternate-reverse;
+    }
+
+    @keyframes pulse{
+      from{transform:scale(1);}to{transform:scale(1.2);}    }
+
+    .card{
+      position:relative;
+      background:linear-gradient(145deg,#111,#0a0a0a);
+      border-radius:24px;
+      padding:40px 30px;
+      max-width:420px;
+      width:100%;
+      text-align:center;
+      box-shadow:0 0 40px rgba(245,180,0,0.15);
+      z-index:2;
+    }
+
+    .logo-wrap{
+      width:140px;
+      height:140px;
+      margin:0 auto 20px;
+      border-radius:50%;
+      padding:6px;
+      background:linear-gradient(135deg,var(--yellow),var(--red));
+      box-shadow:0 0 25px rgba(245,180,0,0.8);
+      animation:glow 2.5s infinite alternate;
+    }
+
+    @keyframes glow{
+      from{box-shadow:0 0 15px rgba(245,180,0,0.6);}to{box-shadow:0 0 35px rgba(245,180,0,1);}    }
+
+    .logo-wrap img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      border-radius:50%;
+      background:#000;
+    }
+
+    h1{
+      font-size:28px;
+      font-weight:700;
+      margin-bottom:8px;
+      letter-spacing:1px;
+    }
+
+    h1 span{color:var(--yellow);}
+
+    .tagline{
+      font-size:14px;
+      color:#ccc;
+      margin-bottom:25px;
+    }
+
+    .points{
+      text-align:left;
+      margin-bottom:30px;
+    }
+
+    .points li{
+      list-style:none;
+      margin:10px 0;
+      font-size:14px;
+      position:relative;
+      padding-left:22px;
+    }
+
+    .points li::before{
+      content:"✔";
+      position:absolute;
+      left:0;
+      color:var(--yellow);
+    }
+
+    .cta{
+      display:inline-block;
+      padding:16px 30px;
+      border-radius:50px;
+      background:linear-gradient(135deg,var(--yellow),var(--red));
+      color:#000;
+      font-weight:700;
+      text-decoration:none;
+      font-size:16px;
+      box-shadow:0 0 25px rgba(245,180,0,0.8);
+      transition:all 0.3s ease;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .cta::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:rgba(255,255,255,0.3);
+      opacity:0;
+      transition:0.3s;
+    }
+
+    .cta:hover{
+      transform:translateY(-3px) scale(1.03);
+      box-shadow:0 0 45px rgba(245,180,0,1);
+    }
+
+    .cta:active{
+      transform:scale(0.95);
+    }
+
+    .cta:active::after{
+      opacity:1;
+    }
+
+    .footer-text{
+      margin-top:20px;
+      font-size:12px;
+      color:#aaa;
+    }
+
+    @media(max-width:480px){
+      h1{font-size:24px;}
+      .card{padding:30px 20px;}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <!-- Logo -->
+    <div class="logo-wrap">
+      <!-- apna logo yaha replace kare -->
+      <img src="logo.png" alt="Aayan Singh Logo">
+    </div>
+
+    <h1>Aayan <span>Singh</span></h1>
+    <p class="tagline">India’s Trusted Cricket Prediction Channel</p>
+<ul class="points">
+      <li>Daily Toss Prediction & Match Prediction</li>
+      <li>Safe & Logical Analysis (No Fake Hype)</li>
+      <li>High Accuracy with Proper Guidance</li>
+      <li>Thousands of Cricket Lovers Joined</li>
+    </ul>
+
+    <a href="https://t.me/+MvKeVP6rex0yZTJl" class="cta">JOIN FOR CRICKET PREDICTION</a>
+
+    <p class="footer-text">Play Smart • Stay Disciplined • Follow Aayan Singh</p>
+  </div>
+
+</body>
+</html>
